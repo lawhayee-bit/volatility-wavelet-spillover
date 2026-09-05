@@ -176,7 +176,7 @@ If you use this code or build on this work, please cite:
 
 **Plain text (MDPI style):**
 
-> Liu, H.; Shen, Y.; Jiang, A. Public-Data Causal Multiscale Wavelet Spillover Learning for Stock Index Volatility Forecasting and Risk Early Warning. *Risks* **2026**, *XX*, XXXX. https://doi.org/10.3390/risksXXXXXXXX
+> Liu, H.; Shen, Y.; Jiang, A. Public-Data Causal Multiscale Wavelet Spillover Learning for Stock Index Volatility Forecasting and Risk Early Warning. *Risks* **2026**, *14(6)*, 129. https://doi.org/10.3390/risks14060129
 
 **BibTeX:**
 
@@ -187,23 +187,13 @@ If you use this code or build on this work, please cite:
               Stock Index Volatility Forecasting and Risk Early Warning},
   journal  = {Risks},
   year     = {2026},
-  volume   = {XX},
-  number   = {XX},
-  pages    = {XXXX},
-  doi      = {10.3390/risksXXXXXXXX},
-  url      = {https://doi.org/10.3390/risksXXXXXXXX}
+  volume   = {14},
+  number   = {6},
+  pages    = {129},
+  doi      = {10.3390/risks14060129},
+  url      = {https://doi.org/10.3390/risks14060129}
 }
 ```
-
-> Volume, issue, article number, and DOI will be updated upon official online publication.
-
-## 🙏 Acknowledgements
-
-We sincerely thank all collaborators and advisors who contributed to this work.
-
-Special thanks to **[Haiyi Li (Gatsby0916)](https://github.com/Gatsby0916)** for his invaluable guidance, expert advice, and consistent support throughout the entire research and development process of this project.
-
-We also gratefully acknowledge our supervisors and research partners for their insightful feedback, constructive discussions, and encouragement at every stage of this work.
 
 ## 📜 License
 
